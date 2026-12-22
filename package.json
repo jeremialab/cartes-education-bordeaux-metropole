@@ -2,6 +2,7 @@
   "name": "cartes-education-bordeaux-metropole",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://jeremialab.github.io/cartes-education-bordeaux-metropole/",
   "type": "module",
   "scripts": {
     "dev": "vite",
